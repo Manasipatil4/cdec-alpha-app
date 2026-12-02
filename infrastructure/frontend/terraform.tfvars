@@ -1,11 +1,11 @@
 # Copy to terraform.tfvars. Do not commit terraform.tfvars.
 
-aws_region  = "us-east-1"
+aws_region  = "eu-north-1"
 environment = "dev"
-application = "cdec-alpha-cbzpb3738"
+application = "manasidevops"
 
-acm_certificate_arn = "arn:aws:acm:us-east-1:593402827940:certificate/c7a03da2-5599-4764-82ad-927baff32f0c"
+acm_certificate_arn = "arn:aws:acm:us-east-1:702764210193:certificate/822dbb4f-1e6d-47a9-ab79-76e307c963c2"
 
 # Use a domain you own — example.com is reserved by AWS and will fail
-dns_zone_name   = "infra-software-architect.online"
-dns_record_name = "www.infra-software-architect.online"
+dns_zone_name   = "devopsproject.shop"
+dns_record_name = "www.devopsproject.shop"
