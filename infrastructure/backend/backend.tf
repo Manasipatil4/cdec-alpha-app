@@ -6,7 +6,7 @@
 
 terraform {
   backend "s3" {
-    bucket = "cdec-alpha-terraform-state-manasipatil"
+    bucket = "manasidevops"
     key    = "backend/terraform.tfstate"
     region = "eu-north-1"
     #profile = "terraform-sessions"
