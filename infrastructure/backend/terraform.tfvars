@@ -35,5 +35,5 @@ additional_tags = {
 # ALB Ingress — AWS Load Balancer Controller + API ingress
 enable_alb_ingress  = true
 ingress_host        = "api.devopsproject.shop"
-acm_certificate_arn = "arn:aws:acm:us-north-1:arn:aws:acm:us-east-1:702764210193:certificate/aa506bb6-fbbc-4a6b-b269-4790ff1efd81"
+acm_certificate_arn = "arn:aws:acm:eu-north-1:arn:aws:acm:us-east-1:702764210193:certificate/aa506bb6-fbbc-4a6b-b269-4790ff1efd81"
 alb_name            = "cdec-alpha-alb"
