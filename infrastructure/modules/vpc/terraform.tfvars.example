@@ -8,7 +8,7 @@ public_subnet_cidrs  = ["10.0.1.0/24", "10.0.2.0/24"]
 private_subnet_cidrs = ["10.0.10.0/24", "10.0.20.0/24"]
 
 # Example for ap-south-1 — change to your region's AZs
-availability_zones = ["ap-south-1a", "ap-south-1b"]
+availability_zones = ["eu-north-1a", "eu-north-1b"]
 
 cluster_name = "my-eks-cluster"
 environment  = "dev"
