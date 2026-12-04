@@ -22,7 +22,7 @@ spec:
     spec:
       containers:
         - name: course-service
-          image: 702764210193.dkr.ecr.eu-north-1.amazonaws.com/alpha/course:IMAGE_TAG
+          image: image: 702764210193.dkr.ecr.eu-north-1.amazonaws.com/alpha/course:latest
           imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8082
