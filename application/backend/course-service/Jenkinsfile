@@ -50,8 +50,8 @@ pipeline {
                     secretKeyVariable: 'AWS_SECRET_ACCESS_KEY'
                 ]]) {
                     sh '''
-                        export AWS_DEFAULT_REGION=eu-west-1
-                        aws ecr get-login-password --region eu-west-1 | \
+                        export AWS_DEFAULT_REGION=eu-north-1
+                        aws ecr get-login-password --region eu-north-1 | \
                             docker login --username AWS --password-stdin 702764210193.dkr.ecr.eu-north-1.amazonaws.com/alpha/course:latest
                         docker push 702764210193.dkr.ecr.eu-north-1.amazonaws.com/alpha/course:latest
                     '''
