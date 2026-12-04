@@ -6,6 +6,12 @@ metadata:
     app: course-service
 spec:
   replicas: 2
+  revisionHistoryLimit: 3
+  strategy:
+    type: RollingUpdate
+    rollingUpdate:
+      maxUnavailable: 0
+      maxSurge: 1
   selector:
     matchLabels:
       app: course-service
@@ -16,10 +22,21 @@ spec:
     spec:
       containers:
         - name: course-service
-          image: 702764210193.dkr.ecr.eu-north-1.amazonaws.com/alpha/course:latest
-          imagePullPolicy: Always
+          image: 702764210193.dkr.ecr.eu-north-1.amazonaws.com/alpha/course:IMAGE_TAG
+          imagePullPolicy: IfNotPresent
           ports:
             - containerPort: 8082
+          readinessProbe:
+            tcpSocket:
+              port: 8082
+            initialDelaySeconds: 20
+            periodSeconds: 5
+            failureThreshold: 6
+          livenessProbe:
+            tcpSocket:
+              port: 8082
+            initialDelaySeconds: 60
+            periodSeconds: 10
           resources:
             requests:
               memory: 256Mi
